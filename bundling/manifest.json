@@ -1,0 +1,10 @@
+{
+    "name": "SchizoLC",
+    "version_number": "1.1.0",
+    "website_url": "https://github.com/sysfab/SchizoLC",
+    "description": "Schizophrenia simulator",
+    "dependencies": [
+        "BepInEx-BepInExPack-5.4.2305",
+        "baer1-ChatCommandAPI-1.3.0"
+    ]
+}
